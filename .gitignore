@@ -1,0 +1,15 @@
+node_modules
+.env
+*.log
+dist
+build
+.expo
+.next
+coverage
+*.tsbuildinfo
+.DS_Store
+.vscode/settings.json
+.idea
+*.swp
+*.swo
+*~
